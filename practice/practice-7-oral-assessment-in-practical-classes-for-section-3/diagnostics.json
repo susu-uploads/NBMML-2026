@@ -1,0 +1,16 @@
+{
+  "normalized": {
+    "mse_sum": 2.4738285541534424,
+    "kl_sum": 5.0988264083862305,
+    "gradient_norm": 31.7794246673584,
+    "max_logvar": 0.722321629524231
+  },
+  "raw": {
+    "mse_sum": 1621126.0,
+    "kl_sum": 8.08318903416269e+19,
+    "gradient_norm": "inf",
+    "max_logvar": 44.975833892822266
+  },
+  "source_sha256": "828aa01e0b571726b3ebef5ab6df658c93cb5717956d3b026841c534a6f7390a",
+  "parameter_count": 389
+}
